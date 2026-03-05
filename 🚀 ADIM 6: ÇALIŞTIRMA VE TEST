@@ -1,0 +1,16 @@
+# 1. Kontrol et
+docker-compose ps
+
+# 2. Logları izle
+docker-compose logs -f backend
+
+# 3. API test
+curl http://localhost:8000/health
+
+# 4. Web arayüzü
+# Tarayıcı: http://localhost:3000
+
+# 5. Botu test et (Paper Trading)
+cd ~/quantum-trader/backend
+source venv/bin/activate
+python core/trading_engine.py
